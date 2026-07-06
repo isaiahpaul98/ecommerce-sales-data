@@ -1,1 +1,1 @@
-![](image/ecommerce2.jpg)
+![Project Screenshot](image/ecommerce2.png)
