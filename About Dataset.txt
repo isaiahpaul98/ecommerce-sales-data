@@ -1,0 +1,28 @@
+About Dataset
+📊 Overview
+This dataset simulates real-world e-commerce sales data with intentional data quality issues.
+
+⚠️ Data Issues
+Missing values
+Inconsistent column names
+Formatting issues
+Outliers
+Data entry errors
+🎯 Purpose
+Designed for practicing:
+
+Data cleaning
+Exploratory Data Analysis (EDA)
+Data visualization
+📁 Columns Description
+Customer: Customer name (may contain inconsistencies)
+Product: Product name
+Category: Product category
+Price: Product price (may include outliers)
+Quantity: Number of items purchased
+Total: Total order value (may contain missing values)
+Date: Order date
+Payment Method: Payment type used
+Status: Order status
+🚀 Note
+This dataset is created for learning and portfolio purposes.
